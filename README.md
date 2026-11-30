@@ -4,9 +4,6 @@ Files for testing [Photo Location Map](https://github.com/TomoyukiAota/photo-loc
 in its repository. Each is listed below with its source and license, which apply to that file, not to this repository
 as a whole.
 
-This repository is private: `cr3/IMG_0028.CR3` holds the serial numbers of the camera that took it, which are kept out
-of public places.
-
 ## cr3/IMG_0028.CR3
 
 A photo of a Canon EOS Rebel T8i (EOS 850D), as the camera wrote it, 22.6 MB: the sensor data, the three JPEGs that
